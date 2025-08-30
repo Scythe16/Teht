@@ -1,2 +1,1 @@
-# Teht
-Lista 
+Useless staff 
